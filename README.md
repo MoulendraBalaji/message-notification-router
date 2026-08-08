@@ -1,8 +1,8 @@
-# HackerRank Orchestrate
+# Message Notification Router
 
-Starter repository for the **HackerRank Orchestrate** 24-hour hackathon.
+An AI-powered **Message Notification Router** for WhatsApp, built for the **HackerRank Orchestrate** 24-hour hackathon.
 
-## Message Notification Router
+## Overview
 
 Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted.
 
