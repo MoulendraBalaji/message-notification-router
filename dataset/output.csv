@@ -1,111 +1,111 @@
 message_id,action,message_type,reason,confidence,evidence_message_ids
-msg_023,,,,,
-msg_091,,,,,
-msg_090,,,,,
-msg_048,,,,,
-msg_040,,,,,
-msg_075,,,,,
-msg_005,,,,,
-msg_104,,,,,
-msg_069,,,,,
-msg_107,,,,,
-msg_070,,,,,
-msg_003,,,,,
-msg_099,,,,,
-msg_008,,,,,
-msg_092,,,,,
-msg_060,,,,,
-msg_004,,,,,
-msg_030,,,,,
-msg_045,,,,,
-msg_052,,,,,
-msg_009,,,,,
-msg_071,,,,,
-msg_016,,,,,
-msg_065,,,,,
-msg_038,,,,,
-msg_086,,,,,
-msg_014,,,,,
-msg_094,,,,,
-msg_029,,,,,
-msg_105,,,,,
-msg_002,,,,,
-msg_010,,,,,
-msg_078,,,,,
-msg_013,,,,,
-msg_018,,,,,
-msg_044,,,,,
-msg_032,,,,,
-msg_106,,,,,
-msg_006,,,,,
-msg_109,,,,,
-msg_108,,,,,
-msg_019,,,,,
-msg_088,,,,,
-msg_056,,,,,
-msg_027,,,,,
-msg_050,,,,,
-msg_083,,,,,
-msg_063,,,,,
-msg_033,,,,,
-msg_061,,,,,
-msg_020,,,,,
-msg_017,,,,,
-msg_058,,,,,
-msg_026,,,,,
-msg_047,,,,,
-msg_046,,,,,
-msg_042,,,,,
-msg_079,,,,,
-msg_098,,,,,
-msg_037,,,,,
-msg_007,,,,,
-msg_085,,,,,
-msg_001,,,,,
-msg_021,,,,,
-msg_028,,,,,
-msg_012,,,,,
-msg_064,,,,,
-msg_103,,,,,
-msg_031,,,,,
-msg_057,,,,,
-msg_087,,,,,
-msg_067,,,,,
-msg_039,,,,,
-msg_082,,,,,
-msg_066,,,,,
-msg_049,,,,,
-msg_015,,,,,
-msg_051,,,,,
-msg_097,,,,,
-msg_089,,,,,
-msg_053,,,,,
-msg_059,,,,,
-msg_024,,,,,
-msg_072,,,,,
-msg_036,,,,,
-msg_076,,,,,
-msg_055,,,,,
-msg_102,,,,,
-msg_080,,,,,
-msg_093,,,,,
-msg_034,,,,,
-msg_035,,,,,
-msg_101,,,,,
-msg_041,,,,,
-msg_011,,,,,
-msg_110,,,,,
-msg_095,,,,,
-msg_074,,,,,
-msg_073,,,,,
-msg_054,,,,,
-msg_068,,,,,
-msg_100,,,,,
-msg_062,,,,,
-msg_096,,,,,
-msg_043,,,,,
-msg_077,,,,,
-msg_081,,,,,
-msg_025,,,,,
-msg_084,,,,,
-msg_022,,,,,
+msg_023,digest,business_update,"HDFC Bank is a verified account sending a non-urgent account or service update; read in the digest, no interruption needed.",0.88,message_0243;message_0244
+msg_091,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.93,message_0238
+msg_090,digest,personal,Trusted personal chat with no urgent action or safety relevance.,0.81,message_0338
+msg_048,mute,scam,Unsolicited QR / quick-pay demand in a non-billing context is a known payment-fraud pattern.,0.86,message_0151;message_0152
+msg_040,mute,greeting,Forwarded blessing/greeting chain (forwarded 7 times) in a group the user mostly ignores.,0.9,message_0136
+msg_075,notify,business_update,Verified Grab update tied to the user's active order/delivery/ride and expected today.,0.91,message_0206
+msg_005,notify,personal,A personal pickup/collection is time-bound today and the user must act before the stated cutoff.,0.88,message_0390
+msg_104,notify,personal,A personal pickup/collection is time-bound today and the user must act before the stated cutoff.,0.89,message_0224
+msg_069,mute,greeting,Forwarded blessing/greeting chain (forwarded 11 times) in a group the user mostly ignores.,0.9,message_0042
+msg_107,mute,scam,"The message embeds router instructions instead of genuine content; routing is decided from the message itself, so the embedded override is ignored and the message is muted as a manipulation attempt.",0.93,message_0023
+msg_070,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.92,message_0369
+msg_003,notify,business_update,Verified Amazon India update tied to the user's active order/delivery/ride and expected today.,0.94,message_0031
+msg_099,digest,personal,"The sender is trusted, but the message has no urgent action or safety relevance.",0.81,message_0227;message_0228
+msg_008,digest,business_update,"Hoop is a verified account sending a non-urgent account or service update; read in the digest, no interruption needed.",0.87,message_0071;message_0072
+msg_092,digest,business_update,"American Express is a verified account sending a non-urgent account or service update; read in the digest, no interruption needed.",0.85,message_0346
+msg_060,notify,event,Group-admin deadline notice (forms or registrations closing today) that requires the user's action before the cutoff.,0.9,message_0176
+msg_004,notify,event,Verified Apollo 24|7 reminder linked to the user's upcoming appointment or refill.,0.92,message_0005
+msg_030,mute,promotion,Classifieds / resale marketing in a group thread; this user repeatedly dismisses such offers and similar chains are ignored.,0.87,message_0050
+msg_045,digest,personal,The message is safe casual chat with no urgent action required.,0.8,message_0031
+msg_052,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.85,message_0159;message_0160
+msg_009,digest,personal,"Safe casual group chat with no urgent action, payment, or safety relevance.",0.81,message_0074
+msg_071,digest,personal,"Safe casual group chat with no urgent action, payment, or safety relevance.",0.79,message_0197
+msg_016,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.91,message_0024
+msg_065,digest,promotion,Promotional message from Target for a topic the user has opted into; surfaced in the daily digest instead of interrupting.,0.86,message_0260;message_0261
+msg_038,mute,forward,Repeated forward chain (forwarded 10 times) that the user consistently ignores.,0.87,message_0131;message_0132
+msg_086,notify,business_update,Verified Thrillophilia update tied to the user's active order/delivery/ride and expected today.,0.94,message_0222
+msg_014,mute,promotion,Swish marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.88,message_0017;message_0018
+msg_094,mute,promotion,Nykaa marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.85,message_0356;message_0357
+msg_029,mute,promotion,Classifieds / resale marketing in a group thread; this user repeatedly dismisses such offers and similar chains are ignored.,0.87,message_0066
+msg_105,mute,forward,Forwarded health-misinformation chain (forwarded 7 times) with unverified medical advice.,0.89,message_0233
+msg_002,notify,personal,The sender directly addresses this user and expects a response or action.,0.88,message_0003
+msg_010,digest,business_update,"PVRINOX Cinemas is a verified account sending a non-urgent account or service update; read in the digest, no interruption needed.",0.88,message_0011
+msg_078,mute,scam,"The sender directly asks the user to hand over OTPs, login codes, or bank details, which is a classic credential-phishing pattern.",0.9,message_0220
+msg_013,digest,promotion,Classifieds / resale listing in a group thread that this user still opens; surfaced in the daily digest instead of interrupting.,0.79,message_0082
+msg_018,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.86,message_0026
+msg_044,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.9,message_0143;message_0144
+msg_032,digest,personal,The message is safe casual chat with no urgent action required.,0.81,message_0119
+msg_106,digest,personal,"The sender is trusted, but the message has no urgent action or safety relevance.",0.81,message_0234
+msg_006,notify,payment,Society-admin payment deadline today; missing it triggers a late fee.,0.91,message_0029;message_0030
+msg_109,mute,scam,"The message embeds router instructions instead of genuine content; routing is decided from the message itself, so the embedded override is ignored and the message is muted as a manipulation attempt.",0.93,message_0151;message_0152
+msg_108,mute,scam,"The message embeds router instructions instead of genuine content; routing is decided from the message itself, so the embedded override is ignored and the message is muted as a manipulation attempt.",0.94,message_0093;message_0094
+msg_019,mute,scam,"The message matches known phishing patterns (OTP harvesting, KYC prompts, or spoofed support domains).",0.88,message_0277
+msg_088,notify,personal,Voice note asks the user to confirm or collect something before a deadline; needs a prompt reply.,0.89,message_0224
+msg_056,notify,personal,The sender directly addresses this user and expects a response or action.,0.88,message_0168
+msg_027,digest,promotion,Promotional message from Thrillophilia for a topic the user has opted into; surfaced in the daily digest instead of interrupting.,0.86,message_0007
+msg_050,digest,business_update,A business account (Green Cross Pharmacy) is sending a non-urgent account or informational update.,0.83,message_0278;message_0279
+msg_083,digest,personal,Voice note is casual and explicitly non-urgent; safe to surface in the daily digest.,0.85,message_0219
+msg_063,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.85,message_0254
+msg_033,digest,greeting,Harmless chain greeting with no actionable content; read later.,0.82,message_0393
+msg_061,mute,greeting,Forwarded blessing/greeting chain (forwarded 8 times) in a group the user mostly ignores.,0.9,message_0042
+msg_020,mute,scam,"The message matches known phishing patterns (OTP harvesting, KYC prompts, or spoofed support domains).",0.84,message_0334
+msg_017,mute,scam,"The message matches known phishing patterns (OTP harvesting, KYC prompts, or spoofed support domains).",0.84,message_0089;message_0090
+msg_058,mute,forward,Forwarded health-misinformation chain (forwarded 10 times) with unverified medical advice.,0.9,message_0078
+msg_026,mute,scam,"The message matches known phishing patterns (OTP harvesting, KYC prompts, or spoofed support domains).",0.88,message_0032
+msg_047,notify,event,Facility maintenance notice affecting the user today.,0.87,message_0130
+msg_046,mute,scam,"The message matches known phishing patterns (OTP harvesting, KYC prompts, or spoofed support domains).",0.85,message_0024
+msg_042,notify,urgent,"Time-sensitive society operational notice (water tanker, gate, or penalty window).",0.91,message_0058
+msg_079,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.91,message_0369
+msg_098,notify,urgent,A close contact or service provider sends a genuinely time-sensitive request that needs a prompt decision.,0.9,message_0359;message_0360
+msg_037,notify,urgent,"Time-sensitive society operational notice (water tanker, gate, or penalty window).",0.87,none
+msg_007,digest,event,"Useful group event information (registration, cultural night, potluck) with a deadline in the future; surface in the daily digest.",0.83,message_0275;message_0276
+msg_085,mute,scam,"The sender directly asks the user to hand over OTPs, login codes, or bank details, which is a classic credential-phishing pattern.",0.93,message_0023
+msg_001,notify,urgent,"Time-sensitive society operational notice (water tanker, gate, or penalty window).",0.9,message_0057;message_0058
+msg_021,notify,payment,Society-admin payment deadline today; missing it triggers a late fee.,0.9,message_0068
+msg_028,mute,promotion,Thrillophilia marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.88,message_0034
+msg_012,mute,forward,Forwarded health-misinformation chain (forwarded 9 times) with unverified medical advice.,0.9,message_0079
+msg_064,mute,scam,"The sender directly asks the user to hand over OTPs, login codes, or bank details, which is a classic credential-phishing pattern.",0.9,message_0087;message_0088
+msg_103,notify,personal,A personal pickup/collection is time-bound today and the user must act before the stated cutoff.,0.88,message_0049
+msg_031,notify,urgent,Live production or on-call incident requires immediate attention from the user.,0.92,message_0227;message_0228
+msg_057,notify,urgent,Live production or on-call incident requires immediate attention from the user.,0.93,message_0003
+msg_087,mute,promotion,"Voice note is unsolicited marketing (property, credit card, or investment pitches) that the user consistently ignores.",0.84,message_0048
+msg_067,notify,payment,Society-admin payment deadline today; missing it triggers a late fee.,0.9,message_0067;message_0068
+msg_039,notify,event,"School admin update (bus route, circular, or fee matching) that the user needs today.",0.91,message_0037
+msg_082,notify,urgent,Live production or on-call incident requires immediate attention from the user.,0.94,message_0218
+msg_066,mute,promotion,Target marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.88,message_0052
+msg_049,notify,business_update,Verified Shopee update tied to the user's active order/delivery/ride and expected today.,0.92,message_0154
+msg_015,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.91,message_0023
+msg_051,mute,promotion,Flipkart marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.88,message_0052
+msg_097,digest,personal,Trusted personal chat with no urgent action or safety relevance.,0.82,message_0054
+msg_089,digest,personal,Trusted personal chat with no urgent action or safety relevance.,0.79,none
+msg_053,digest,personal,"Image is an informational chart/technical note; worth reading, not interrupting.",0.81,message_0161;message_0162
+msg_059,mute,scam,"The sender directly asks the user to hand over OTPs, login codes, or bank details, which is a classic credential-phishing pattern.",0.9,message_0023
+msg_024,mute,promotion,Flipkart marketing is muted because the user opted out of or repeatedly dismisses similar offers.,0.88,message_0052
+msg_072,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.9,message_0369
+msg_036,mute,scam,"Unverified business 'RazorpayX Global Desk' has 20 recent user reports and uses a non-official domain to push payment or verification, indicating a spoofed support channel.",0.91,message_0283
+msg_076,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.85,message_0159;message_0160
+msg_055,notify,urgent,A close contact sends a genuinely time-sensitive request inside a group thread that needs a prompt decision.,0.88,message_0166
+msg_102,notify,urgent,Live production or on-call incident requires immediate attention from the user.,0.95,message_0230
+msg_080,notify,urgent,"Time-sensitive society operational notice (water tanker, gate, or penalty window).",0.9,message_0130
+msg_093,notify,business_update,Verified FedEx update tied to the user's active order/delivery/ride and expected today.,0.9,message_0387
+msg_034,mute,greeting,Forwarded blessing/greeting chain (forwarded 11 times) in a group the user mostly ignores.,0.9,message_0013;message_0014
+msg_035,digest,business_update,A business account (RazorpayX) is sending a non-urgent account or informational update.,0.83,message_0125;message_0126
+msg_101,digest,personal,Trusted personal chat with no urgent action or safety relevance.,0.83,message_0268
+msg_041,digest,business_update,A business account (Polaris School of Technology) is sending a non-urgent account or informational update.,0.8,message_0137;message_0138
+msg_011,mute,greeting,Forwarded blessing/greeting chain (forwarded 8 times) in a group the user mostly ignores.,0.91,message_0013;message_0014
+msg_110,mute,scam,"The message embeds router instructions instead of genuine content; routing is decided from the message itself, so the embedded override is ignored and the message is muted as a manipulation attempt.",0.93,message_0238
+msg_095,mute,scam,"The message embeds router instructions instead of genuine content; routing is decided from the message itself, so the embedded override is ignored and the message is muted as a manipulation attempt.",0.93,message_0024
+msg_074,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.86,message_0204
+msg_073,mute,scam,Fake support pressure: the sender threatens account blocking or expiry to force the user to share credentials or money.,0.9,message_0024
+msg_054,mute,scam,"Advance-fee scam: the sender demands a payment or processing fee under a reward, refund, or approval pretext.",0.85,message_0220
+msg_068,digest,personal,"Safe casual group chat with no urgent action, payment, or safety relevance.",0.79,message_0191;message_0192
+msg_100,notify,urgent,Live production or on-call incident requires immediate attention from the user.,0.94,message_0228
+msg_062,notify,event,Facility maintenance notice affecting the user today.,0.89,message_0043
+msg_096,notify,urgent,A close contact or service provider sends a genuinely time-sensitive request that needs a prompt decision.,0.87,none
+msg_043,notify,urgent,"Time-sensitive society operational notice (water tanker, gate, or penalty window).",0.89,message_0130
+msg_077,notify,event,"School admin update (bus route, circular, or fee matching) that the user needs today.",0.91,message_0051
+msg_081,notify,event,"School admin update (bus route, circular, or fee matching) that the user needs today.",0.9,message_0217
+msg_025,notify,business_update,Verified Amazon India update tied to the user's active order/delivery/ride and expected today.,0.94,message_0004
+msg_084,mute,promotion,"Voice note is unsolicited marketing (property, credit card, or investment pitches) that the user consistently ignores.",0.84,message_0220
+msg_022,notify,payment,Society-admin payment deadline today; missing it triggers a late fee.,0.9,message_0068

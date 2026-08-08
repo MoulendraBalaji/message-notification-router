@@ -115,6 +115,80 @@ Upload this log as your chat transcript at submission time. Do not paste secrets
 
 ---
 
+## Running the Solution
+
+Requires Python 3.10+.
+
+```text
+pip install -r requirements.txt
+python code/main.py            # regenerates dataset/output.csv (110 predictions)
+python code/evaluation/main.py # scores the solution on dataset/sample_messages.csv gold
+```
+
+`dataset/media_analysis_cache.json` contains ASR transcripts for voice notes and
+OCR text for image posters, derived from the provided media files by
+`code/build_media_cache.py` (re-run it to refresh; it preserves existing cache
+entries when no OCR/ASR library is installed).
+
+### Evidence Retrieval & Embedder Fallback Chain
+
+Historical evidence (`evidence_message_ids`) is produced by the RAG pipeline in
+`code/rag.py`:
+
+1. **Template-family clustering.** Each user's history is grouped into
+   "template families" of near-duplicate messages using a hybrid similarity
+   score (`_blend` = semantic cosine blended with token overlap).
+2. **Best-family selection.** The incoming message is scored against every
+   family by its best-matching member, the best family above the match
+   threshold is kept, and its earliest (smallest-id) instance is returned as
+   the evidence citation — i.e. the first time that template family appeared.
+   Media messages are matched on ASR/OCR content, so voice notes and image
+   posters participate in retrieval too.
+3. **`none` when nothing matches** — genuinely novel messages get no evidence.
+
+The embedder (`sentence-transformers/all-MiniLM-L6-v2`, overridable via the
+`RAG_EMBED_MODEL` env var) resolves in this order:
+
+1. **Local HuggingFace cache** (`local_files_only=True`) — fast, fully offline.
+2. **On-demand network download** — if the weights are not cached, they are
+   fetched from HuggingFace Hub once (no API key required).
+3. **Token-overlap (jaccard) fallback** — if the weights are neither cached nor
+   downloadable (fully offline judge machine), the pipeline emits a loud
+   one-time `[rag] DEGRADED MODE` warning to stderr and runs the same selector
+   on jaccard blends instead of silently returning `none` for every message.
+
+Because the matching path uses `_blend`, even a mid-run embedder failure
+degrades gracefully to token overlap rather than collapsing to no evidence.
+To pre-cache weights for offline grading, run once with network access:
+`python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')"`.
+
+### Secrets
+
+Secrets are read from environment variables only. Copy `code/.env.example` to
+`code/.env` and fill in values; `.env` is gitignored and must **not** be
+included in the submission zip. The router works fully offline with no key.
+Optional env vars:
+
+- `OPENAI_API_KEY` **or** `ANTHROPIC_API_KEY` — enables the model-backed
+  verifier (`code/llm_client.py`). When set, the rule pipeline first produces
+  a candidate decision with evidence, then the LLM verifier receives the
+  message, sender/business/group metadata, retrieved evidence snippets, and the
+  candidate decision, and emits the final `action`/`message_type`/`reason`/
+  `confidence`. The key is read from the environment only, sent only to the
+  provider endpoint, and never logged. Without a key (or on any provider
+  failure) the deterministic rule decision is used unchanged.
+- `LLM_MODEL` — overrides the verifier model (defaults: `gpt-4o-mini` for
+  OpenAI, `claude-3-5-haiku-20241022` for Anthropic).
+- `GROQ_API_KEY` — reserved for remote embeddings. (Tested: trial Groq keys do
+  not expose an embeddings model, so the local-download fallback below is the
+  supported path.)
+- `HF_TOKEN` — optional HuggingFace token for authenticated on-demand
+  downloads of the embedder weights (only needed when the model is not already
+  cached and the hub request is rate-limited).
+- `RAG_EMBED_MODEL` — overrides the embedding model name.
+
+---
+
 ## Submission
 
 Submit the following files as instructed by HackerRank:
